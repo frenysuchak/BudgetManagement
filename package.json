@@ -1,0 +1,41 @@
+{
+  "name": "smartbudgetsystem-client",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "react-scripts start",
+    "dev": "react-scripts start",
+    "dev:client": "react-scripts start",
+    "dev:server": "npm run dev --prefix server",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "seed:server": "npm run seed --prefix server"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.8.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.14.0",
+    "react-scripts": "^5.0.1",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
